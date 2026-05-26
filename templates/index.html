@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="hero">
+        <h1 class="logo">Kuvaj<span>Srbija</span></h1>
+        <p class="tagline">Tvoj digitalni kuvar za svaki dan. Kada ne znaš šta za ručak – mi biramo za tebe!</p>
+        <a href="/kuvaj"><button class="main-btn">NASUMIČNI RECEPT</button></a>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="box"><h3>💡 Kulinarski savet</h3><p>Uvek dodaj prstohvat šećera u paradajz sos da ubiješ kiselost!</p></div>
+            <div class="box"><h3>Vaša reklama</h3><p>Ovaj prostor može biti vaš! Kontaktirajte nas.</p></div>
+        </aside>
+
+        <main>
+            {% if recept %}
+            <div class="recipe-card">
+                <img src="/static/img/{{ recept.slika }}">
+                <div class="card-content">
+                    <h2>{{ recept.ime }}</h2>
+                    <p class="meta">⏱ {{ recept.vreme }} | 🔥 {{ recept.tezina }}</p>
+                    <h3>Sastojci:</h3><ul>{% for s in recept.sastojci %}<li>{{ s }}</li>{% endfor %}</ul>
+                    <h3>Priprema:</h3><p class="instr">{{ recept.priprema }}</p>
+                </div>
+            </div>
+            {% else %}
+            <div class="welcome-box">
+                <h2>Dobrodošli u kuhinju!</h2>
+                <p>Klikni na dugme gore i dozvoli nam da te inspirišemo. Svaki recept je proveren i spreman za tvoju rernu!</p>
+                <div class="grid-pregled">
+                    <div class="grid-item">🥗 Zdravo</div>
+                    <div class="grid-item">🥩 Domaće</div>
+                    <div class="grid-item">🍰 Slatko</div>
+                </div>
+            </div>
+            {% endif %}
+        </main>
+
+        <aside class="sidebar">
+            <div class="box"><h3>Kontakt</h3><p>nebeskikod1@gmail.com</p></div>
+        </aside>
+    </div>
+</body>
+</html>

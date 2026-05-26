@@ -1,0 +1,41 @@
+body { font-family: 'Poppins', sans-serif; background: #f0f2f5; text-align: center; padding: 20px; }
+header { margin-bottom: 30px; }
+.main-btn { background: #ff7675; color: white; padding: 15px 40px; border: none; border-radius: 50px; font-size: 1.2rem; cursor: pointer; transition: 0.3s; }
+.main-btn:hover { background: #d63031; transform: scale(1.05); }
+.recipe-card { background: white; max-width: 650px; margin: 30px auto; border-radius: 25px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1); text-align: left; }
+img { width: 100%; height: 350px; object-fit: cover; }
+.card-content { padding: 30px; }
+ul { padding-left: 20px; color: #555; }
+.instr { line-height: 1.8; color: #333; font-size: 1.1rem; }
+/* Novi dizajn za raspored */
+.container { 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    padding: 20px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+.sidebar { width: 250px; }
+.box { 
+    background: white; padding: 20px; border-radius: 15px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 20px; 
+}
+/* Prilagođavanje za telefone */
+@media (max-width: 900px) {
+    .container { flex-direction: column; }
+    .sidebar { width: 100%; }
+}
+/* Hero sekcija */
+.hero { background: linear-gradient(135deg, #ff9f43, #ff6b6b); padding: 60px 20px; color: white; border-radius: 0 0 50px 50px; }
+.logo span { color: #ffeaa7; }
+.tagline { font-size: 1.2rem; margin: 20px 0; opacity: 0.9; }
+
+/* Welcome box */
+.welcome-box { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+.grid-pregled { display: flex; gap: 15px; justify-content: center; margin-top: 20px; }
+.grid-item { background: #f0f2f5; padding: 15px 25px; border-radius: 15px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+.grid-item:hover { background: #ff7675; color: white; }
+
+/* Kartice (ostaje isto, samo dodato malo paddinga) */
+.meta { color: #d63031; font-weight: 600; margin-bottom: 15px; }
